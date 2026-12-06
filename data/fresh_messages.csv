@@ -1,0 +1,41 @@
+message,intent
+where's my stuff,track_order
+my package still hasnt shown up,track_order
+it's been a week and nothing arrived,track_order
+when will my parcel get here?,track_order
+I did not get my parcel yet,track_order
+is my delivery coming today,track_order
+"the courier never came, what's going on with my shipment",track_order
+can you tell me where the box I ordered is right now,track_order
+how long until my items are delivered,track_order
+nothing has arrived and the tracking page hasn't updated,track_order
+I want my money back,get_refund
+"the shoes don't fit, can I return them for a refund",get_refund
+"please refund me, the item came broken",get_refund
+how do I get reimbursed for a cancelled order,get_refund
+"I sent the jacket back two weeks ago, where is my refund",get_refund
+can I get a refund on this,get_refund
+the product is not what I expected and I'd like my money returned,get_refund
+"I returned it, when will the money be back in my account",get_refund
+you owe me money for the missing item,get_refund
+I'd like to send this back and get paid back,get_refund
+my card got declined,payment_issue
+checkout keeps failing when I try to pay,payment_issue
+I was billed twice for the same order,payment_issue
+the payment page shows an error,payment_issue
+why won't it accept my visa,payment_issue
+paypal isn't working at checkout,payment_issue
+I paid but the order says unpaid,payment_issue
+there's a charge on my statement I don't recognise,payment_issue
+"can't complete my purchase, the bank says the transaction failed",payment_issue
+my apple pay didn't go through,payment_issue
+i cant log in,recover_password
+forgot my password,recover_password
+it says my password is wrong but I know it's right,recover_password
+I'm locked out of my account,recover_password
+the reset email never came,recover_password
+"how do I change my password, I can't remember it",recover_password
+can't sign in to my account,recover_password
+my login isn't working,recover_password
+I need a new password,recover_password
+I keep getting incorrect password when I try to get into my profile,recover_password

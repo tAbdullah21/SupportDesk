@@ -1,0 +1,7 @@
+ticket_id,subject,message
+T-101,Unable to check out or sign in,"My payment failed at checkout. I also forgot my password."
+T-102,Delivery update,"Can you check the status of my order? I haven't received it yet."
+T-103,Something went wrong,"Something went wrong yesterday. Can someone help?"
+T-104,Request for my money back,"I would like a refund for my purchase."
+T-105,Locked out of account,"I’m locked out and the sign-in link has expired."
+T-106,Password reset,"I need to reset my password to open my account."

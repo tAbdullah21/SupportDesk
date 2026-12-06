@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.supportdesk-env/
+feedback.sqlite3*
+logs/
+.pytest_cache/
+
+.DS_Store
+Thumbs.db
+.env
+.streamlit/secrets.toml

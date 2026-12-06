@@ -1,0 +1,12 @@
+{
+  "seed": 42,
+  "test_fraction": 0.2,
+  "min_model_score": 0.7,
+  "queues": {
+    "track_order": "Order tracking",
+    "get_refund": "Refund requests",
+    "payment_issue": "Payment support",
+    "recover_password": "Account access"
+  },
+  "clause_score": 0.85
+}

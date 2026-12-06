@@ -1,0 +1,21 @@
+question,expected_step,reference
+Where are my headphones?,track_item,SD-1042
+Any idea when the charger will arrive?,track_item,SD-1044
+Has my laptop sleeve been delivered yet?,track_item,SD-1043
+Can you track my order SD-1042?,track_item,SD-1042
+Where's the USB-C charger?,track_item,SD-1044
+I was charged twice,report_duplicate,
+My card shows two charges for the headphones.,report_duplicate,SD-1042
+I've been billed twice for my order.,report_duplicate,
+The same payment appears twice on my statement.,report_duplicate,
+The laptop sleeve doesn't fit. Can I send it back?,return_item,SD-1043
+Can I return the charger?,return_item,SD-1044
+I'd like a refund for order SD-1043.,return_item,SD-1043
+Where is my refund?,refund_status,T-107
+Any update on the refund for my laptop sleeve?,refund_status,T-107
+What happened to my refund?,refund_status,T-107
+I requested a refund for the charger. Any news?,no_matching_refund,SD-1044
+My payment failed at checkout.,payment_help,
+I forgot my password.,sign_in,
+Where is order SD-9999?,unknown_order,SD-9999
+My payment failed. I also forgot my password.,ask_for_detail,

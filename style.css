@@ -1,0 +1,19 @@
+.stMainBlockContainer {max-width: 1170px; padding-top: 4.4rem; padding-bottom: 3rem;}
+.desk-brand {display: flex; align-items: center; gap: .65rem; font-size: 1.25rem; font-weight: 750; letter-spacing: -.05em; padding-bottom: 1rem;}
+.desk-mark {display: inline-grid; place-items: center; width: 1.95rem; height: 1.95rem; border-radius: .55rem .55rem .55rem .13rem; background: #175c47; color: white;}
+.st-key-ticket_list, .st-key-selected_ticket {background: #fff; border: 1px solid #d4ddd4; border-radius: 14px; padding: 1rem 1.25rem;}
+.st-key-selected_ticket {border-top: 4px solid #247352;}
+.st-key-selected_ticket [data-testid="stText"] {font-family: inherit; line-height: 1.6;}
+.st-key-ticket_list [role="radiogroup"] label {border-bottom: 1px solid #e4e9e3; padding: .65rem .1rem; width: 100%;}
+.st-key-ticket_list [role="radiogroup"] label:last-child {border: 0;}
+.st-key-selected_ticket hr {margin: .5rem 0;}
+@media (max-width: 700px) {
+  .stMainBlockContainer {padding: 3rem 1.1rem 2rem;}
+  .st-key-ticket_list, .st-key-selected_ticket {padding: 1rem;}
+}
+.st-key-ask_panel, .st-key-help_answer {background: #fff; border: 1px solid #d4ddd4; border-radius: 14px; padding: 1.1rem 1.3rem;}
+.st-key-help_answer {background: #eaf4ed; border-top: 3px solid #247352;}
+.st-key-help_answer [data-testid="stText"] {font-family: inherit; line-height: 1.5;}
+.st-key-ask_panel [data-testid="stForm"] {padding: 0;}
+.st-key-your_orders {border: 1px solid #d0ddd0; background: #edf4ec; border-radius: 14px; padding: 1.1rem 1.3rem;}
+.st-key-your_orders [data-testid="stBaseButton-secondary"] {justify-content: flex-start; text-align: left; background: #fbfdf9;}
